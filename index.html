@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>張睿恩 Ryan Chang | Digital Card</title>
+  <meta name="description" content="張睿恩 Ryan Chang 的單頁個人電子名片">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="auraCanvas" aria-hidden="true"></canvas>
+
+  <header class="topbar" data-animate="drop">
+    <a class="brand" href="#home" aria-label="Ryan Chang home">
+      <span class="brand-mark">RC</span>
+      <span data-i18n="brand">張睿恩</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#timeline" data-i18n="navStories">紀錄</a>
+      <a href="#lab" data-i18n="navLab">日常</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="controls" aria-label="Display controls">
+      <button class="icon-btn" id="langToggle" type="button" aria-label="Switch language">
+        <span class="toggle-text">EN</span>
+      </button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">學生 / 日文學習者 / 動漫與日音愛好者</p>
+        <h1><span data-i18n="heroName">張睿恩</span><small>Ryan Chang</small></h1>
+        <p class="hero-lead" data-i18n="heroLead">曾在日本生活兩年，喜歡動漫、日音，也正在練習把自己的興趣做成網站。</p>
+        <div class="hero-tags" aria-label="Interests">
+          <span data-i18n="tagOne">動漫</span>
+          <span data-i18n="tagTwo">日音</span>
+          <span data-i18n="tagThree">日文 N2</span>
+          <span data-i18n="tagFour">網頁練習</span>
+        </div>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#contact" data-i18n="ctaContact">聯絡我</a>
+          <a class="ghost-btn" href="#timeline" data-i18n="ctaStory">看看紀錄</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Abstract portrait of Ryan Chang">
+        <div class="portrait-orbit"><span></span><span></span><span></span></div>
+        <img class="portrait-img" alt="抽象霧銀鈷藍人物肖像" src="data:image/svg+xml,%3Csvg width='720' height='720' viewBox='0 0 720 720' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='35%25' r='62%25'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='38%25' stop-color='%2397f9ff'/%3E%3Cstop offset='72%25' stop-color='%233b6cff'/%3E%3Cstop offset='100%25' stop-color='%23050a18'/%3E%3C/radialGradient%3E%3ClinearGradient id='m' x1='18%25' y1='10%25' x2='88%25' y2='92%25'%3E%3Cstop stop-color='%23f5f7fb'/%3E%3Cstop offset='0.45' stop-color='%238aa2ff'/%3E%3Cstop offset='1' stop-color='%230cf5d4'/%3E%3C/linearGradient%3E%3Cfilter id='blur'%3E%3CfeGaussianBlur stdDeviation='14'/%3E%3C/filter%3E%3C/defs%3E%3Crect width='720' height='720' rx='160' fill='%23070b16'/%3E%3Ccircle cx='360' cy='330' r='245' fill='url(%23g)' opacity='.95'/%3E%3Cpath d='M179 520c43-96 105-145 181-145s138 49 181 145c-82 61-280 62-362 0Z' fill='url(%23m)'/%3E%3Cpath d='M258 240c16-72 62-116 116-116 72 0 122 59 109 139-10 61-49 105-104 105-83 0-139-49-121-128Z' fill='%23f2f6ff'/%3E%3Cpath d='M250 245c72-113 184-92 237-13-6-93-73-154-154-134-52 13-96 62-83 147Z' fill='%2309172c'/%3E%3Ccircle cx='302' cy='268' r='12' fill='%23050a18'/%3E%3Ccircle cx='414' cy='268' r='12' fill='%23050a18'/%3E%3Cpath d='M324 325c28 23 67 22 95-2' stroke='%23050a18' stroke-width='12' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='538' cy='182' r='50' fill='%230cf5d4' opacity='.68' filter='url(%23blur)'/%3E%3Ccircle cx='165' cy='198' r='56' fill='%2377a7ff' opacity='.72' filter='url(%23blur)'/%3E%3Cpath d='M145 574c120 49 306 56 431-8' stroke='%23ffffff' stroke-opacity='.5' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+        <div class="stat-chip chip-one"><strong>2</strong><span data-i18n="chipOne">年日本生活</span></div>
+        <div class="stat-chip chip-two"><strong>N2</strong><span data-i18n="chipTwo">日文能力</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Profile highlights">
+      <div class="ticker-track">
+        <span>Anime</span><span>J-Pop</span><span>JLPT N2</span><span>Japan Life</span>
+        <span>Anime</span><span>J-Pop</span><span>JLPT N2</span><span>Japan Life</span>
+      </div>
+    </section>
+
+    <section class="section about-grid" id="about">
+      <div class="section-intro" data-animate="rise">
+        <p class="eyebrow" data-i18n="aboutEyebrow">關於我</p>
+        <h2 data-i18n="aboutTitle">普通學生，也有一點和日本有關的生活經驗。</h2>
+      </div>
+      <div class="bio-panel" data-animate="rise">
+        <p data-i18n="bioText">睿恩是一位普通學生，曾經在日本生活過兩年，因此對日文、動漫和日本音樂特別有興趣。目前具備日文 N2 程度，也正在學習用 HTML、CSS 和 JavaScript 做出更有個人風格的網站。</p>
+        <div class="metrics">
+          <div><strong>2</strong><span data-i18n="metricYears">年日本生活</span></div>
+          <div><strong>N2</strong><span data-i18n="metricProjects">日文能力</span></div>
+          <div><strong>∞</strong><span data-i18n="metricAwards">想看的作品</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cards-section" id="timeline">
+      <div class="section-intro" data-animate="rise">
+        <p class="eyebrow" data-i18n="storyEyebrow">紀錄</p>
+        <h2 data-i18n="storyTitle">把生活經驗和興趣整理成自己的介紹。</h2>
+      </div>
+      <div class="story-cards">
+        <article class="story-card" data-animate="flip">
+          <span class="year">Japan</span>
+          <h3 data-i18n="storyOneTitle">在日本生活過兩年</h3>
+          <p data-i18n="storyOneText">曾經接觸日本的生活環境與文化，讓我對語言、日常習慣和流行文化更有感覺。</p>
+        </article>
+        <article class="story-card" data-animate="flip">
+          <span class="year">N2</span>
+          <h3 data-i18n="storyTwoTitle">日文能力 N2</h3>
+          <p data-i18n="storyTwoText">能閱讀一般日文文章，也能理解不少動漫、音樂歌詞和日常對話內容。</p>
+        </article>
+        <article class="story-card" data-animate="flip">
+          <span class="year">Now</span>
+          <h3 data-i18n="storyThreeTitle">用網站整理自己</h3>
+          <p data-i18n="storyThreeText">正在把興趣、學習紀錄和個人特色做成一個會動的自我介紹網站。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section lab" id="lab">
+      <div class="section-intro" data-animate="rise">
+        <p class="eyebrow" data-i18n="labEyebrow">我的日常</p>
+        <h2 data-i18n="labTitle">目前最常出現在生活裡的幾件事。</h2>
+      </div>
+      <div class="lab-board">
+        <button class="lab-item active" data-topic="sound"><span data-i18n="labSound">動漫</span></button>
+        <button class="lab-item" data-topic="interface"><span data-i18n="labInterface">日音</span></button>
+        <button class="lab-item" data-topic="coffee"><span data-i18n="labCoffee">日文</span></button>
+      </div>
+      <div class="lab-display" data-animate="rise">
+        <div class="pulse-graph" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        <div>
+          <h3 id="labTitle" data-i18n="labDisplayTitle">喜歡從動漫裡認識不同故事</h3>
+          <p id="labText" data-i18n="labDisplayText">平常會看動漫，也喜歡注意角色、世界觀、配樂和畫面風格，之後也想做一個自己的作品清單。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-copy" data-animate="rise">
+        <p class="eyebrow" data-i18n="contactEyebrow">聯絡我</p>
+        <h2 data-i18n="contactTitle">想聊動漫、日音、日文學習，或一起做作業都可以。</h2>
+        <p data-i18n="contactText">下面先放假資料，之後可以換成真正的信箱、IG 或其他社群連結。</p>
+      </div>
+      <div class="contact-panel" data-animate="rise">
+        <a href="mailto:student.ryan@example.com">student.ryan@example.com</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram / @ryan.daily</a>
+        <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub / ryan-practice</a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noreferrer">YouTube / J-Music Playlist</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Ryan Chang</span>
+    <span data-i18n="footerText">用 HTML、CSS、JavaScript 做出來的一張自我介紹卡。</span>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
